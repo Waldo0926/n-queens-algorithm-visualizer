@@ -2,6 +2,7 @@
 
 [![类型](https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-%E8%AF%BE%E7%A8%8B%E4%BD%9C%E4%B8%9A-2563eb?style=for-the-badge)](#)
 [![技术](https://img.shields.io/badge/%E6%8A%80%E6%9C%AF-Python-7c3aed?style=for-the-badge)](#)
+[![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-MIT-16a34a?style=for-the-badge)](LICENSE)
 
 [English](README.md) · **中文**
 
@@ -82,3 +83,7 @@ python -m unittest discover -s tests -p "test_*.py"
 ## 为什么没有把原压缩包直接放上来？
 
 原始课程目录中包括虚拟环境、IDE 配置、多个实验草稿、绝对本地路径、Windows 专用 GUI 配置和学生信息。公开 GitHub 版本已经删除这些内容，并重新拆分为独立算法模块、CLI、GUI、测试与 benchmark，使它更像一个可维护的软件项目，而不是课程作业备份。
+
+## 许可证
+
+MIT License，详见 [`LICENSE`](LICENSE)。

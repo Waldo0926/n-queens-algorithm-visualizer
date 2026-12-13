@@ -2,6 +2,7 @@
 
 [![Type](https://img.shields.io/badge/Type-Coursework-2563eb?style=for-the-badge)](#)
 [![Tech](https://img.shields.io/badge/Tech-Python-7c3aed?style=for-the-badge)](#)
+[![License](https://img.shields.io/badge/License-MIT-16a34a?style=for-the-badge)](LICENSE)
 
 **English** · [中文](README.zh-CN.md)
 
@@ -24,7 +25,7 @@ N-Queens is small enough to understand visually but rich enough to demonstrate s
 Requirements: **Python 3.10+**. The core algorithms use only the standard library.
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Waldo0926/n-queens-algorithm-visualizer.git
 cd n-queens-algorithm-visualizer
 
 python main.py solve --algorithm backtracking --n 8
@@ -155,3 +156,7 @@ The original archive contained multiple experimental scripts, IDE metadata, a vi
 ## Further ideas
 
 Potential extensions include simulated annealing, min-conflicts, genetic algorithms, search-tree animation, symmetry-aware solution counting, and benchmark plotting.
+
+## License
+
+MIT License. See [`LICENSE`](LICENSE).
